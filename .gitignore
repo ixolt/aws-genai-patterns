@@ -1,0 +1,16 @@
+# Local agent and editor settings
+.claude/settings.local.json
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Source documents and scratch files are not part of the skill
+*.pdf
+*.tmp
+
+# Python bytecode
+__pycache__/
+*.pyc

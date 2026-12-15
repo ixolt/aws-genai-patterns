@@ -1,0 +1,8 @@
+{
+  // Prose lines are long on purpose: one sentence or table row per line.
+  "config": {
+    "MD013": false
+  },
+  "globs": ["**/*.md"],
+  "ignores": ["node_modules/**"]
+}
